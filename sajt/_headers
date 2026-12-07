@@ -1,0 +1,11 @@
+# Netlify zaglavlja (radi i za drag & drop deploy)
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Slike: nedelju dana keša (imena fajlova nisu verzionisana, pa ne duže)
+/assets/img/*
+  Cache-Control: public, max-age=604800

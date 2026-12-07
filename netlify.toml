@@ -1,0 +1,3 @@
+# Netlify: sajt je statičan, nema build koraka — objavljuje se folder "sajt".
+[build]
+  publish = "sajt"
